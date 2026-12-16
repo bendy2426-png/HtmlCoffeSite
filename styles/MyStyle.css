@@ -1,0 +1,546 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #000;
+    color: #fff;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+.squaer1 {
+    position: relative;
+    width: 100%;
+    min-height: 700px;
+    overflow: hidden;
+    background: #000;
+    padding-top: 20px;
+}
+
+.UpCoff {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 60%;
+    object-fit: cover;
+    z-index: 0;
+    z-index: -2;
+}
+
+.NavWrap {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    gap: 20px;
+}
+
+.logo {
+    height: 60px;
+    width: auto;
+}
+
+.NAvPanel {
+    display: flex;
+    gap: 28px;
+    font-size: 16px;
+    align-items: center;
+}
+
+.NAvPanel a {
+    color: #fff;
+    transition: color 0.3s;
+}
+
+.NAvPanel a:hover {
+    color: #f9a413;
+}
+
+.NavIcons {
+    display: flex;
+    gap: 12px;
+}
+
+.IconBtn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+}
+
+.EnjText {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 64px;
+    line-height: 1.1;
+    margin: 160px auto 0;
+    padding: 0 20px;
+    color: #fff;
+    max-width: 900px;
+}
+
+.squaer2 {
+    width: 100%;
+    background-color: #F9F2DB;
+    padding: 70px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    color: #3B1E08;
+}
+
+.AboutText {
+    max-width: 520px;
+}
+
+.UpTextBig {
+    font-size: 40px;
+    margin: 0 0 20px;
+}
+
+.TextBig {
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.6;
+    margin: 0 0 30px;
+}
+
+.Downutton {
+    height: 48px;
+    width: 140px;
+    border: none;
+    border-radius: 10px;
+    background-color: #f9a413;
+    color: #fff;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.Downutton:hover {
+    background-color: #3B1E08;
+    color: #F9F2DB;
+}
+
+.Stiks3 {
+    max-width: 45%;
+    height: auto;
+}
+
+.squaer3 {
+    width: 100%;
+    background-color: #3B1E08;
+    padding: 70px 40px 90px;
+    color: #F9F2DB;
+}
+
+.SQRUpTxt {
+    text-align: center;
+    font-size: 40px;
+    margin: 0 0 50px;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+
+.ImagesSQR3 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    text-align: center;
+}
+
+.ImagesSQR3 > div,
+.FeatureCard {
+    flex: 1 1 200px;
+    max-width: 250px;
+    margin: 0 auto;
+}
+
+.FeatureCard img {
+    margin: 0 auto 15px;
+    height: 60px;
+    width: auto;
+}
+
+.FeatureCard h2 {
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.FeatureCard h5 {
+    font-size: 13px;
+    font-weight: normal;
+    line-height: 1.6;
+    margin: 0;
+    color: #e0d6c8;
+}
+
+.squaer4 {
+    width: 100%;
+    background-color: #F9F2DB;
+    padding: 70px 40px 80px;
+    color: #3B1E08;
+}
+
+.MenuHead {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+}
+
+.MenuTitle {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 38px;
+    margin: 0;
+}
+
+.SeeAllBtn {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #f9a413;
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    padding: 12px 24px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.3s;
+}
+
+.SeeAllBtn:hover {
+    background-color: #d98c0b;
+}
+
+.MenuCards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.MenuCard {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.MenuCard .SqrImmg1,
+.MenuCard .SqrImmg2,
+.MenuCard .SqrImmg3 {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.MenuCard h2 {
+    font-size: 20px;
+    margin: 0 0 8px;
+    color: #3B1E08;
+}
+
+.Rating {
+    color: #f9a413;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.MenuCard p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #6b5b4d;
+    margin: 0 0 18px;
+}
+
+.CardBottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #3B1E08;
+}
+
+.AddCartBtn {
+    background-color: #fff;
+    border: 1px solid #f9a413;
+    color: #f9a413;
+    border-radius: 8px;
+    padding: 8px 14px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: all 0.3s;
+}
+
+.AddCartBtn:hover {
+    background-color: #f9a413;
+    color: #fff;
+}
+
+.footer {
+    width: 100%;
+    background-color: #3B1E08;
+    color: #F9F2DB;
+    padding: 60px 40px 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.FooterCol {
+    flex: 1 1 240px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.FooterLogo {
+    width: 140px;
+    margin-bottom: 15px;
+}
+
+.FooterCol h3 {
+    margin: 0 0 18px;
+    font-size: 18px;
+}
+
+.FooterCol p {
+    margin: 6px 0;
+    color: #e0d6c8;
+}
+
+.Socials {
+    margin-top: 15px;
+    display: flex;
+    gap: 12px;
+    font-size: 18px;
+}
+
+.Socials span {
+    cursor: pointer;
+}
+
+.Socials span:hover {
+    color: #f9a413;
+}
+
+.EmailInput {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.SubscribeBtn {
+    background-color: #f9a413;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    padding: 10px 22px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s;
+}
+
+.SubscribeBtn:hover {
+    background-color: #d98c0b;
+}
+
+.SmallTxt {
+    font-size: 12px;
+    margin-top: 12px;
+    color: #c8b9a6;
+}
+
+.Copyright {
+    flex-basis: 100%;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    margin-top: 40px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: #c8b9a6;
+}
+
+@media (max-width: 1194px) {
+    .EnjText {
+        font-size: 52px;
+        margin-top: 130px;
+    }
+
+    .squaer2 {
+        padding: 60px 30px;
+        gap: 30px;
+    }
+
+    .squaer3,
+    .squaer4 {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .MenuCards {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 900px) {
+    .NavWrap {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .NAvPanel {
+        order: 3;
+        flex-basis: 100%;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .EnjText {
+        font-size: 44px;
+        margin-top: 100px;
+    }
+
+    .squaer2 {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .AboutText {
+        max-width: 100%;
+    }
+
+    .Stiks3 {
+        max-width: 80%;
+    }
+
+    .ImagesSQR3 {
+        justify-content: center;
+    }
+
+    .ImagesSQR3 > div,
+    .FeatureCard {
+        flex: 1 1 45%;
+        max-width: 45%;
+    }
+
+    .MenuCards {
+        grid-template-columns: 1fr;
+    }
+
+    .MenuHead {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .SeeAllBtn {
+        position: static;
+        transform: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .NavWrap {
+        padding: 10px 16px;
+    }
+
+    .logo {
+        height: 44px;
+    }
+
+    .NAvPanel {
+        font-size: 14px;
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+
+    .EnjText {
+        font-size: 32px;
+        margin-top: 70px;
+        padding: 0 16px;
+    }
+
+    .squaer1 {
+        min-height: 500px;
+    }
+
+    .squaer2,
+    .squaer3,
+    .squaer4,
+    .footer {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .UpTextBig,
+    .SQRUpTxt,
+    .MenuTitle {
+        font-size: 28px;
+    }
+
+    .TextBig {
+        font-size: 14px;
+    }
+
+    .ImagesSQR3 > div,
+    .FeatureCard {
+        flex: 1 1 100%;
+        max-width: 100%;
+    }
+
+    .MenuCard .SqrImmg1,
+    .MenuCard .SqrImmg2,
+    .MenuCard .SqrImmg3 {
+        height: 160px;
+    }
+
+    .CardBottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .FooterCol {
+        flex: 1 1 100%;
+    }
+}
